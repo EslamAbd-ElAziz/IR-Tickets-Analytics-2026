@@ -2,7 +2,7 @@
 
 > An end-to-end Power BI project analyzing Workforce Management (WFM) Incident Report (IR) tickets: volumes, statuses, team performance, and SLA compliance.
 
-**[View the live report on Power BI](PASTE_YOUR_POWER_BI_PUBLIC_LINK_HERE)**
+**[View the live report on Power BI]([PASTE_YOUR_POWER_BI_PUBLIC_LINK_HERE](https://app.powerbi.com/view?r=eyJrIjoiNmI0N2Y3YzQtYTYzYy00NGFlLTg5MjgtZTY1Yzc3YzMxOTc5IiwidCI6IjI4NzlmMmQ1LWVlODYtNGUzMi04NjFlLTcyMzgxYjJlOTkzZCJ9&embedImagePlaceholder=true)**
 
 ## Table of Contents
 - [Project Overview](#project-overview)
